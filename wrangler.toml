@@ -1,5 +1,3 @@
 name = "codei2l"
 compatibility_date = "2026-12-08"
-
-[assets]
-directory = "./public"
+pages_build_output_dir = "./public"
