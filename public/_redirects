@@ -1,0 +1,2 @@
+# Redirect unknown paths cleanly to the landing page
+/* /index.html 200

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CODE I2L — Idea to Life | Websites, Apps, Marketing &amp; Content</title>
+  <meta name="description"
+    content="CODE I2L brings website development, mobile apps, digital marketing, and content creation under one roof so growing businesses launch faster and convert better.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,600;8..144,700;8..144,800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <!-- Consistent Frosted Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="CODE I2L Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 64 64" fill="none">
+            <path
+              d="M44 21.5C40.9 17.5 36.2 15 30.8 15C21.5 15 14 22.6 14 32C14 41.4 21.5 49 30.8 49C36.2 49 40.9 46.5 44 42.5"
+              stroke="#F2EDE7" stroke-width="7" stroke-linecap="square" />
+            <rect x="40" y="28.5" width="7.5" height="7.5" rx="1.5" fill="#C4BAB0" />
+          </svg>
+        </span>
+        <span class="brand-name">CODE I2L</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#services" class="nav-link">Capabilities</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/919347325305?text=Hi%20CODE%20I2L,%20I%20want%20to%20build%20my%20business%20online"
+          target="_blank" rel="noopener noreferrer" class="nav-cta">Let's Talk ↗</a>
+      </div>
+
+      <button id="mobile-menu-btn" type="button" class="mobile-menu-btn" aria-label="Toggle navigation menu"
+        aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 7h16"></path>
+          <path d="M4 12h16"></path>
+          <path d="M4 17h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#services" class="mobile-nav-link">Capabilities</a>
+        <a href="#process" class="mobile-nav-link">Process</a>
+        <a href="#faq" class="mobile-nav-link">FAQ</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a href="https://wa.me/919347325305?text=Hi%20CODE%20I2L,%20I%20want%20to%20build%20my%20business%20online"
+          target="_blank" rel="noopener noreferrer" class="mobile-nav-cta">Let's Talk ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero + Screen-Enlarging Portal (Light Surface: #C4BAB0) -->
+    <section id="hero" class="hero-section" data-surface="light">
+      <div class="hero-container">
+        <div class="hero-inner-wrap">
+          <h1 class="hero-title">
+            <span class="hero-line"><span class="hero-line-inner">YOUR IDEA</span></span>
+            <span class="hero-line">
+              <span class="hero-line-inner">
+                BUILT TO <span id="hero-typed" class="typed-word" aria-live="polite">CONVERT</span><span
+                  class="typed-cursor" aria-hidden="true">|</span>
+              </span>
+            </span>
+          </h1>
+
+          <div class="hero-split">
+            <p class="hero-lead">
+              Websites, mobile apps, digital marketing, and content—engineered together under one roof so your business
+              launches faster and sells smarter.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#services" class="btn-outline">Explore Capabilities ↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screen-Enlarging Showcase Portal -->
+      <div class="enlarge-stage" data-surface="light">
+        <div id="enlarge-portal" class="enlarge-portal" data-surface="dark">
+          <div class="enlarge-inner container">
+            <div class="enlarge-grid">
+              <div>
+                <h2 class="enlarge-heading">One cohesive system from concept to revenue.</h2>
+              </div>
+              <p class="enlarge-copy">
+                Strategy, design, engineering, and acquisition move in lockstep—eliminating handoff delays and keeping
+                every touchpoint sharp.
+              </p>
+            </div>
+            <div class="enlarge-metrics">
+              <div class="metric-item">
+                <span class="metric-val">4-in-1</span>
+                <span class="metric-lbl">Web · Apps · Marketing · Content</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">Weeks</span>
+                <span class="metric-lbl">From kickoff to live launch</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">100%</span>
+                <span class="metric-lbl">Built around measurable growth</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Bottom-Up Stacked Cards Block (trybounty.ai Mechanism + Motion Graphics) -->
+    <section id="services" class="cards-stack-section">
+      <div class="cards-stack">
+
+        <!-- Layer 1: Website Development -->
+        <article id="card-web" class="stack-card stack-card--sand" style="--card-i: 0;">
+          <div class="card-copy">
+            <div>
+              <h2 class="card-title">Website Development</h2>
+              <p class="card-desc">
+                Custom, fast-loading storefronts structured to earn trust in five seconds and convert visitors into
+                direct inquiries.
+              </p>
+            </div>
+            <ul class="card-points">
+              <li>Custom mobile-first UI/UX architecture</li>
+              <li>Speed-first, clean front-end engineering</li>
+              <li>Direct WhatsApp &amp; lead capture flows</li>
+            </ul>
+          </div>
+          <div class="card-stage">
+            <div class="mg-bounty-scene" aria-hidden="true">
+              <div class="mg-bounty-card mg-step-1">
+                <span class="mg-icon-box">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M3 9h18" />
+                  </svg>
+                </span>
+                <p class="mg-bounty-title">Brand Storefront</p>
+                <div class="mg-bars">
+                  <span class="mg-bar mg-bar--long"></span>
+                  <span class="mg-bar mg-bar--short"></span>
+                </div>
+                <div class="mg-seal-badge mg-step-2">
+                  <span>Fast</span>
+                  <small>Web</small>
+                </div>
+              </div>
+              <div class="mg-status-pill mg-step-3">✓ Conversion Ready</div>
+            </div>
+            <p class="stage-outcome">Stronger first-impression trust, clearer positioning, and higher lead capture.</p>
+          </div>
+        </article>
+
+        <!-- Layer 2: App Development -->
+        <article id="card-apps" class="stack-card stack-card--charcoal" style="--card-i: 1;">
+          <div class="card-copy">
+            <div>
+              <h2 class="card-title">App Development</h2>
+              <p class="card-desc">
+                Smooth iOS and Android applications engineered for everyday customer retention and direct mobile access.
+              </p>
+            </div>
+            <ul class="card-points">
+              <li>Cross-platform iOS &amp; Android builds</li>
+              <li>Frictionless onboarding &amp; daily flows</li>
+              <li>Reliable API &amp; backend integration</li>
+            </ul>
+          </div>
+          <div class="card-stage">
+            <div class="mg-flow-row" aria-hidden="true">
+              <div class="mg-node mg-step-1">
+                <span class="mg-icon-box">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="6" y="2" width="12" height="20" rx="2" />
+                    <path d="M12 18h.01" />
+                  </svg>
+                </span>
+                <p class="mg-node-title">Mobile App</p>
+                <span class="mg-node-sub">iOS · Android</span>
+              </div>
+              <div class="mg-connector mg-conn-1"><span class="mg-pulse-line"></span></div>
+              <div class="mg-icon-stack mg-step-2">
+                <span class="mg-stack-tile">UI</span>
+                <span class="mg-stack-tile mg-stack-tile--active">APP</span>
+                <span class="mg-stack-tile">QA</span>
+              </div>
+              <div class="mg-connector mg-conn-2"><span class="mg-pulse-line mg-pulse-line--2"></span></div>
+              <div class="mg-status-pill mg-step-3">✓ Shipped</div>
+            </div>
+            <p class="stage-outcome">Seamless product engagement wherever your customers are.</p>
+          </div>
+        </article>
+
+        <!-- Layer 3: Digital Marketing -->
+        <article id="card-marketing" class="stack-card stack-card--chalk" style="--card-i: 2;">
+          <div class="card-copy">
+            <div>
+              <h2 class="card-title">Digital Marketing</h2>
+              <p class="card-desc">
+                Data-backed acquisition campaigns that bring ready-to-buy customers straight to your offer.
+              </p>
+            </div>
+            <ul class="card-points">
+              <li>Targeted search &amp; social acquisition</li>
+              <li>Landing-to-lead conversion tracking</li>
+              <li>Continuous ROI &amp; funnel optimization</li>
+            </ul>
+          </div>
+          <div class="card-stage">
+            <div class="mg-bounty-scene" aria-hidden="true">
+              <div class="mg-bounty-card mg-step-1">
+                <span class="mg-icon-box">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 17l6-6 4 4 8-8" />
+                    <path d="M17 7h4v4" />
+                  </svg>
+                </span>
+                <p class="mg-bounty-title">Growth Funnel</p>
+                <div class="mg-chart-bars">
+                  <span class="mg-c-bar" style="--h: 35%;"></span>
+                  <span class="mg-c-bar" style="--h: 58%;"></span>
+                  <span class="mg-c-bar" style="--h: 80%;"></span>
+                  <span class="mg-c-bar mg-c-bar--peak" style="--h: 100%;"></span>
+                </div>
+                <div class="mg-seal-badge mg-step-2">
+                  <span>High</span>
+                  <small>ROI</small>
+                </div>
+              </div>
+              <div class="mg-status-pill mg-step-3">✓ Qualified Leads</div>
+            </div>
+            <p class="stage-outcome">Lower acquisition waste and compounding sales momentum.</p>
+          </div>
+        </article>
+
+        <!-- Layer 4: Content Creation -->
+        <article id="card-content" class="stack-card stack-card--obsidian" style="--card-i: 3;">
+          <div class="card-copy">
+            <div>
+              <h2 class="card-title">Content Creation</h2>
+              <p class="card-desc">
+                Clear, persuasive copy and cohesive visuals that articulate your brand story across every channel.
+              </p>
+            </div>
+            <ul class="card-points">
+              <li>Conversion-focused web &amp; offer copy</li>
+              <li>Cohesive brand visuals &amp; campaign assets</li>
+              <li>Consistent voice across every channel</li>
+            </ul>
+          </div>
+          <div class="card-stage">
+            <div class="mg-flow-row" aria-hidden="true">
+              <div class="mg-node mg-step-1">
+                <span class="mg-icon-box">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 20h9" />
+                    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                  </svg>
+                </span>
+                <p class="mg-node-title">Brand Voice</p>
+                <span class="mg-node-sub">Copy &amp; Visuals</span>
+              </div>
+              <div class="mg-connector mg-conn-1"><span class="mg-pulse-line"></span></div>
+              <div class="mg-icon-stack mg-step-2">
+                <span class="mg-stack-tile">Copy</span>
+                <span class="mg-stack-tile mg-stack-tile--active">Art</span>
+                <span class="mg-stack-tile">Ad</span>
+              </div>
+              <div class="mg-connector mg-conn-2"><span class="mg-pulse-line mg-pulse-line--2"></span></div>
+              <div class="mg-status-pill mg-step-3">✓ Published</div>
+            </div>
+            <p class="stage-outcome">Instant differentiation in crowded markets and stronger buyer trust.</p>
+          </div>
+        </article>
+
+        <!-- Layer 5: Final Workflow (Static) -->
+        <article id="card-workflow" class="stack-card stack-card--black" style="--card-i: 4;">
+          <div class="card-copy">
+            <div>
+              <h2 class="card-title">One Unified Workflow</h2>
+              <p class="card-desc">
+                Stop coordinating four separate vendors. CODE I2L unites product, brand, and growth into a single launch
+                timeline.
+              </p>
+            </div>
+            <a href="#contact" class="card-cta">Start a Project ↗</a>
+          </div>
+          <div class="card-stage">
+            <div class="workflow-summary">
+              <div class="wf-item">
+                <span class="wf-num">01</span>
+                <div>
+                  <h3 class="wf-title">Affordable Pricing</h3>
+                  <p class="wf-copy">Transparent scopes built for growing budgets.</p>
+                </div>
+              </div>
+              <div class="wf-item">
+                <span class="wf-num">02</span>
+                <div>
+                  <h3 class="wf-title">Fast Delivery</h3>
+                  <p class="wf-copy">Single-team speed with zero handoff delays.</p>
+                </div>
+              </div>
+              <div class="wf-item">
+                <span class="wf-num">03</span>
+                <div>
+                  <h3 class="wf-title">Modern Design</h3>
+                  <p class="wf-copy">Clean interfaces engineered for instant trust.</p>
+                </div>
+              </div>
+              <div class="wf-item">
+                <span class="wf-num">04</span>
+                <div>
+                  <h3 class="wf-title">Client-Focused</h3>
+                  <p class="wf-copy">Anchored to measurable business growth.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 4. Zig-Zag & Scroll Zoom-In / Zoom-Out Process (#141414 Dark Surface) -->
+    <section id="process" class="process-section" data-surface="dark">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title kinetic-heading">From raw idea to live market momentum.</h2>
+          </div>
+          <p class="section-lead">
+            A clear, four-step rhythm designed to keep quality high and launch timelines tight.
+          </p>
+        </div>
+
+        <div class="zigzag-list">
+          <article class="zigzag-row">
+            <div class="zigzag-text">
+              <span class="zigzag-step">Step 01</span>
+              <h3 class="zigzag-title">Discovery &amp; Fixed Scope</h3>
+              <p class="zigzag-copy">
+                We align on your business goals, target buyers, and exact deliverables upfront—so timelines and pricing
+                stay transparent from day one.
+              </p>
+            </div>
+            <div class="zigzag-visual scroll-zoom">
+              <div class="visual-frame">
+                <span class="visual-index">01</span>
+                <p class="visual-caption">Clear Goals · Transparent Scope</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="zigzag-row zigzag-row--reverse">
+            <div class="zigzag-text">
+              <span class="zigzag-step">Step 02</span>
+              <h3 class="zigzag-title">Interactive Prototype &amp; Review</h3>
+              <p class="zigzag-copy">
+                You see the real layout, copy, and user flow early—allowing fast, focused feedback before full
+                production begins.
+              </p>
+            </div>
+            <div class="zigzag-visual scroll-zoom">
+              <div class="visual-frame">
+                <span class="visual-index">02</span>
+                <p class="visual-caption">Early Preview · Zero Guesswork</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="zigzag-row">
+            <div class="zigzag-text">
+              <span class="zigzag-step">Step 03</span>
+              <h3 class="zigzag-title">Production Build &amp; Testing</h3>
+              <p class="zigzag-copy">
+                We build, optimize for speed and mobile responsiveness, and test every interaction end-to-end before a
+                single visitor arrives.
+              </p>
+            </div>
+            <div class="zigzag-visual scroll-zoom">
+              <div class="visual-frame">
+                <span class="visual-index">03</span>
+                <p class="visual-caption">Performance · Cross-Device QA</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="zigzag-row zigzag-row--reverse">
+            <div class="zigzag-text">
+              <span class="zigzag-step">Step 04</span>
+              <h3 class="zigzag-title">Go-Live &amp; Ongoing Momentum</h3>
+              <p class="zigzag-copy">
+                We deploy cleanly to production, verify analytics and lead routing, and support your growth campaigns as
+                demand scales.
+              </p>
+            </div>
+            <div class="zigzag-visual scroll-zoom">
+              <div class="visual-frame">
+                <span class="visual-index">04</span>
+                <p class="visual-caption">Smooth Launch · Scale Ready</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Frequently Asked Questions (#EAE4DD Warm Chalk) -->
+    <section id="faq" class="faq-section" data-surface="light">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro">
+            <h2 class="section-title kinetic-heading">Questions, answered clearly.</h2>
+            <p class="section-lead faq-lead">
+              Everything you need to know about working with CODE I2L before starting a brief.
+            </p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-question">
+                <span>What services does CODE I2L provide under one roof?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>We handle Website Development, iOS &amp; Android App Development, Digital Marketing, and Content
+                  Creation as one coordinated team—so your product, brand voice, and customer acquisition launch
+                  together.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>How quickly can a website or mobile app launch?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Most custom websites ship in 2–4 weeks depending on scope, while mobile apps and full multi-channel
+                  launches follow clear weekly milestones agreed upfront before work begins.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>How does pricing work?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>We quote fixed, transparent milestone pricing tailored to your exact deliverables and stage of
+                  growth—no surprise retainers or hidden vendor markups.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Can I start with just one service and expand later?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Yes. Every capability works standalone or as part of a complete launch. Many clients start with a
+                  high-converting website and add mobile apps, content, or marketing as they scale.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Do I own the final code, designs, and brand assets?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer">
+                <p>Yes. Upon project completion and milestone settlement, you receive full ownership of your custom
+                  code, designs, and campaign assets, backed by our <a href="confidentiality-ip.html">Confidentiality
+                    &amp; IP Notice</a>.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Direct Contact & WhatsApp Brief (Light Surface: #C4BAB0) -->
+    <section id="contact" class="contact-section" data-surface="light">
+      <div class="container">
+        <div class="contact-layout">
+          <div>
+            <h2 class="section-title kinetic-heading">
+              <span class="contact-line-1">Ready to go from</span>
+              <span class="contact-line-2"> <span id="contact-typed" class="typed-inline">idea</span> to live?</span>
+            </h2>
+            <p class="section-lead contact-lead">
+              Skip the endless back-and-forth. Send a quick brief straight to our WhatsApp desk—you'll speak directly
+              with the people building your project.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <a href="tel:+919347325305" class="contact-row-main">
+                  <span class="contact-row-label">Phone / WhatsApp</span>
+                  <span class="contact-row-value">+91 9347325305</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="+919347325305"
+                  aria-label="Copy phone number">Copy</button>
+              </div>
+              <div class="contact-row">
+                <a href="mailto:codei2l1710@gmail.com" class="contact-row-main">
+                  <span class="contact-row-label">Email</span>
+                  <span class="contact-row-value">codei2l1710@gmail.com</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="codei2l1710@gmail.com"
+                  aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <form id="whatsapp-form" class="contact-form">
+            <div class="form-head">
+              <h3 class="form-title">Send a brief via WhatsApp</h3>
+              <span class="form-badge">Direct Desk</span>
+            </div>
+            <div class="form-stack">
+              <div class="form-row-2">
+                <label class="field-label">
+                  <span class="field-caption">Full Name</span>
+                  <input id="name" type="text" required placeholder="Your name" class="field-input">
+                </label>
+
+                <label class="field-label">
+                  <span class="field-caption">Phone Number</span>
+                  <input id="phone" type="tel" required pattern="[0-9\-\+\s]+" title="Please enter a valid phone number"
+                    placeholder="+91 00000 00000" class="field-input">
+                </label>
+              </div>
+
+              <div class="form-row-2">
+                <label class="field-label">
+                  <span class="field-caption">Email (Optional)</span>
+                  <input id="email" type="email" placeholder="you@company.com" class="field-input">
+                </label>
+
+                <label class="field-label">
+                  <span class="field-caption">Service Focus</span>
+                  <select id="service-select" class="field-input">
+                    <option value="Website Development">Website Development</option>
+                    <option value="App Development">App Development</option>
+                    <option value="Digital Marketing">Digital Marketing</option>
+                    <option value="Content Creation">Content Creation</option>
+                    <option value="Full Digital Launch">Full Digital Launch</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="field-label">
+                <span class="field-caption">Project Brief</span>
+                <textarea id="message" required
+                  placeholder="Tell us what you are building and what goal matters most..."
+                  class="field-textarea"></textarea>
+              </label>
+
+              <button type="submit" class="btn-dark form-submit">Send via WhatsApp ↗</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Unified Footer (Consistent Roboto Flex Typography, Dark Surface: #000000) -->
+  <footer class="site-footer site-footer--main" data-surface="dark">
+    <div class="container">
+      <div class="footer-main-grid">
+        <div class="footer-brand-col">
+          <div class="footer-logo-lockup">
+            <span class="footer-c-mark" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 64 64" fill="none">
+                <path
+                  d="M44 21.5C40.9 17.5 36.2 15 30.8 15C21.5 15 14 22.6 14 32C14 41.4 21.5 49 30.8 49C36.2 49 40.9 46.5 44 42.5"
+                  stroke="#F2EDE7" stroke-width="7" stroke-linecap="square" />
+                <rect x="40" y="28.5" width="7.5" height="7.5" rx="1.5" fill="#C4BAB0" />
+              </svg>
+            </span>
+            <p class="footer-display">CODE I2L</p>
+          </div>
+          <p class="footer-display-sub">Idea to Life — Websites, mobile apps, digital marketing, and content built under
+            one roof.</p>
+          <p class="footer-copyright">© 2026 CODE I2L. All rights reserved.</p>
+        </div>
+
+        <div class="footer-columns">
+          <div>
+            <p class="footer-col-title">Studio</p>
+            <ul class="footer-list">
+              <li><a href="#services">Capabilities</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-col-title">Legal</p>
+            <ul class="footer-list">
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+              <li><a href="engagement-policy.html">Engagement Policy</a></li>
+              <li><a href="confidentiality-ip.html">Confidentiality &amp; IP</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
